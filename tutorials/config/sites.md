@@ -36,14 +36,6 @@ This is a 'contains' search, so wildcards (like \*) are not supported.
 Be wary of making the match *too* broad.  You don't want to block an entire region of the country.
 {% endnote %}
 
-## Banning Proxy Sites
-
-To enable the proxy site ban, set `ban_proxies` to true.  
-
-{% note %}
-Enabling this feature requires either a game restart, or a coder character doing `ruby Login.update_blacklist` to initialize the proxy blacklist.  After the initial load, it will be periodically updated.
-{% endnote %}
-
 ## max_connections
 
 Limits the number of simultaneous connections from a single host/IP.

@@ -31,7 +31,7 @@ See [Setting up HTTPS]({{site.baseurl}}/tutorials/install/https.html).
 
 ### bind_address
 
-When hosting a game on a host with separate public/private IP addresses (commonly found with AWS) you'll need to tell the server to start up on the private IP.  Do this by setting the `bind_address` config option to the private IP.
+When hosting a game on a host with separate public/private IP addresses (commonly found with AWS) you'll need to tell the server to start up on the private IP.  Do this by setting the `bind_address` config option to the private IP. This setting only applies to the telnet port, not the website.
 
 {% note %} 
 Remember to restart the game engine after changing this setting.

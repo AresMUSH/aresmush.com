@@ -184,22 +184,20 @@ This only makes sense inside a dropdown menu.
 
 ## Configuring Captcha
 
-You can use either CloudFlare [Turnstile](https://www.cloudflare.com/application-services/products/turnstile/) or Google's [ReCaptcha v2](https://www.google.com/recaptcha/intro/) to discourage bots from creating accounts.  If you don't want to use either one, you may want to disable `allow_web_registration`. 
+You can use enable CloudFlare [Turnstile](https://www.cloudflare.com/application-services/products/turnstile/)to discourage bots from creating accounts.  If you don't want to use either one, you may want to disable `allow_web_registration`. 
 
-You'll need to consult the specific Turnstile/ReCaptcha docs for detailed instructions, but in general the steps are the same for both:
+You'll need to consult the specific Turnstile docs for detailed instructions, but in general the steps are:
 
 1. Create a free account.
-2. Add a Turnstile/ReCaptcha widget.
+2. Add a Turnstile widget.
 3. Add your domain name to the widget. (You can also add "localhost" if you're doing local testing.)
 4. Get your "site key" and "secret". 
-
-Depending on the provider, you might have to hunt a bit to find the site key and secret. For example, in ReCaptcha you might need to look at the code snippets like: `<div class="g-recaptcha" data-sitekey="ABCD123"></div>`.
 
 To configure the captcha information:
 
 1. Select Admin -> Setup
 2. Edit `secrets.yml`.
-3. Enter **either** the Turnstile site key and secret, or the ReCaptcha one. You can't use both.
+3. Enter the Turnstile site key and secret.
 
 ## Custom CSS Style
 
@@ -261,11 +259,19 @@ The Web Portal has a number of configuration options.  To set them:
 
 ### allow_html_in_markdown
 
-Many of the Web Portal pages allow players to enter [Markdown](https://daringfireball.net/projects/markdown/syntax).  By default, Ares allows HTML in its Markdown text.  This gives players a great deal of flexibility for embedding images, youtube videos, or custom styles.  However, it *could* be used to run malicious or annoying javascript code.  If you run into trouble, you can tell Ares to run Markdown in safe mode by disabling HTML.
+Many of the Web Portal pages allow players to enter [Markdown](https://daringfireball.net/projects/markdown/syntax).  By default, Ares does not allow HTML in markdown for safety reasons.
+
+{% warning %}
+Enabling HTML in markdown opens you up to XSS attacks, where a player can embed javascript to take malicious actions basically anywhere on the web portal. It is not recommended. Enable at your own risk.
+{% endwarning %}
 
 ### max_upload_size_kb and max_folder_size_kb
 
 You can configure the maximum sizes for an individual file upload, and an entire character's folder.  By default these are 300kb (per file) and 2000 kb (for the entire folder).  Wiki admins are not subject to these restrictions.
+
+### max_body_size_kb
+
+Limits the body size on requests. Unless you've got people writing novels as wiki pages, you shouldn't need to mess with this.
 
 ### website_code_path
 
@@ -292,3 +298,24 @@ The game automatically creates a downloadable export of the wiki and web portal 
 ### char_backup_cleanup_cron
 
 This cron job cleans up character backup files.  By default it's nightly.  You shouldn't change this.
+
+### permitted_hosts
+
+As an added layer of security, you can restrict the game server API so only requests coming from the web portal are accepted. This prevents a malicious actor from sending API messages directly to the server from their own app or program.
+
+{% note %}
+Changes to this setting will not take effect until you restart the game engine.
+{% endnote %}
+
+Example: if your game is hosted on yourmush.aresmush.com you can set it to:
+
+```
+- yourmush.aresmush.com
+```
+
+If you also do local development on a dev portal, you should also add localhost:
+
+```
+- yourmush.aresmush.com
+- localhost
+```

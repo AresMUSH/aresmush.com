@@ -17,6 +17,11 @@ AresMUSH features a fully-integrated **Web Portal** that allows you to interact 
 
 For a visual guide to these features, you can check out the "Playing from the Web Portal" screencast from the [MUSH 101 Tutorial](/mush-101/play-webportal.html).
 
+
+{% note %}
+This tutorial is for an older version of AresMUSH. The basic concepts are still the same, but some of the screens are different now and you can now play fully from the web portal on most games.
+{% endnote %}
+
 <iframe width="560" height="315" src="https://www.youtube.com/embed/x4RD3SE7EU8" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 [Link to video](https://www.youtube.com/embed/x4RD3SE7EU8)
@@ -41,14 +46,9 @@ The game can automatically capture scene logs - stripped of OOC spam but includi
 
 ## Play from the Web
 
-You can participate in active scenes directly from the scene page.  There's no special client code that might be blocked by firewalls - it's just a regular web page.  This can serve as a substitute for offline Google Docs style RP or extended scenes.
+The play page lets you participate in scenes, chat in channels, and send pages/PMs. There's no special client code that might be blocked by firewalls - it's just a regular web page. 
 
-{% include pretty_image.html file='web-portal/scene-live.png' %}
-
-The Web Portal also offers a dedicated web client.  You can connect to your character and issue game commands just as you would from your MUSH client.  It's not very fancy, but it does provide an automatic keepalive and dual input windows.  With the Ares scene code, scenes are logged to the game itself, so you don't need to worry about logging.
-
-{% include pretty_image.html file='web-portal/play.png' %}
-
+{% include pretty_image.html file='web-portal/play-screen.png' %}
 
 ## Game Wiki
 

@@ -21,6 +21,7 @@
 
 ### Web Portal Hooks
 
-* [Custom Routes](/tutorials/code/hooks/custom-routes.html) - Adding custom routes (pages) to the web portal.
+* [Icon Classes](/tutorials/code/hooks/icon-classes.html) - Adding custom classes to the profile icons.
 * [Sidebar](/tutorials/code/hooks/sidebar.html) - Adding custom sections to the web portal sidebar.
+* [Custom Routes](/tutorials/code/hooks/custom-routes.html) - Adding custom routes (pages) to the web portal.
 * [Wiki Char Export](/tutorials/code/hooks/wiki-export.html) - Adding custom output to the wiki character export.

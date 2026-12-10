@@ -61,7 +61,7 @@ This will wipe out any code changes that exist on your game server. This only af
 {% endwarning %}
 
     cd aresmush 
-    git reset --hard origin master
+    git reset --hard origin/master
 
     then 
 
@@ -74,12 +74,12 @@ If you're not sure if you have custom code, you can compare your game's code to 
 
 
     cd aresmush
-    git diff origin master
+    git diff origin/master
 
     then 
 
     cd ../ares-webportal
-    git diff origin master
+    git diff origin/master
     
 If you get spammed by file differences, your code is different. If the command just completes silently, you have no custom code.
 

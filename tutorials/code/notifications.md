@@ -32,12 +32,7 @@ These notifications are associated with a specific kind of object - a mail messa
 
 ### Browser Notifications
 
-Browser alerts are transient messages that appear in the bottom-right corner of the web portal.  Depending on the player's browser and computer settings, they may also appear in the computer's notification center.
-
-{% include pretty_image.html file='notif-browser.png' %}
-
-{% include pretty_image.html file='notif-pc.png' width="sm" %}
-
+Browser alerts are transient messages that appear in the computer's notification center.
 
 For a player to see these notifications in their computer's notification center:
 
@@ -46,6 +41,8 @@ For a player to see these notifications in their computer's notification center:
 <li>The player must click 'Accept' or 'Allow' when the game asks them if they want to allow notifications from the game's website. This can be changed later in the browser settings.</li>
 <li>The game must be set up with HTTPS security.</li>
 </ul>
+
+{% include pretty_image.html file='notif-pc.png' width="sm" %}
 
 ### Game Channel
 
