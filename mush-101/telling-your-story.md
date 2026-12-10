@@ -32,7 +32,7 @@ There will be **major plots**, which stretch out for longer periods of time and 
 
 A lot of scenes are just **character development**.  These scenes usually involve one-off social encounters – drinks at the bar, a chat in the park, etc.  While they might seem less interesting than the bigger plots, these scenes are actually vital for developing your character and their relationships.  If you want to do a plotline where your character has to deal with their long lost father returning to town nobody's going to care unless you've first spent time building up connections with other characters.  And fighting the dragon is more fun when you're with friends (or enemies) and not complete strangers.
 
-{% include pretty_image.html file='postpics/bar-scene.jpg' caption='Bars are popular hangouts on MUSHes, just like in real life.' %}
+{% include pretty_image.html file='mush101/bar-scene.jpg' caption='Bars are popular hangouts on MUSHes, just like in real life. Screenshot from TV series Battlestar Galactica.' %}
 
 ## Starting a Scene
 
@@ -45,8 +45,6 @@ It takes at least two people to play a scene, so you'll need to coordinate with 
 > Don't be offended or discouraged if the answer at any particular moment is 'no'.  It's like any social activity – sometimes people are busy doing other things or just not in the mood.
 
 Figuring out what to play can be the hardest part.  Sometimes it will be obvious, like if your character is injured and the other character is a doctor.   Other times it can feel like the lead-in to a bad joke:  "So a schoolteacher, an outlaw and a barber walk into a bar…" Be creative!  Sometimes the best scenes come from the most random collection of characters.
-
-{% include pretty_image.html file='postpics/bar-joke.jpg' width="sm" caption='Image by Maury Aaseng' %}
 
 ### Pick a Location
 
