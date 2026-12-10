@@ -9,13 +9,11 @@ collections:
   uploads:
     title: Uploads
     output: true
-email: faraday@aresmush.com
 tagline: A New Breed of MUSH Server
 description: AresMUSH is a new kind of server for online text-based roleplaying games
   (MUSHes).
 baseurl: ''
 url: ''
-twitter_username: lynnnoton
 github_username: lynnfaraday
 markdown: kramdown
 theme: minima
