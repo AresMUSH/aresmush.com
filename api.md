@@ -8,7 +8,7 @@ This is the spec for the public AresCentral API. To request access to the API, [
 
 ## Games Directory
 
-Gives basic information about public/open AresMUSH games. Does not include games that have been down for an extended period, or games that have marked themselves as "In Development". However, it _does_ include games that in Alpha/Beta.
+Gives basic information about public/open AresMUSH games. Does not include games that have been down for an extended period, or games that have marked themselves as "In Development". However, it _does_ include games that are in Alpha/Beta.
 
 ### URL
 
